@@ -8,11 +8,11 @@ export const pages = {
   },
   '/services': {
     title: 'Marketinške usluge: sadržaj, oglašavanje i web | DeVision',
-    description: 'Vođenje društvenih mreža, foto i video produkcija, digitalno oglašavanje, brending, web i SEO te organizacija evenata. Upoznajte usluge DeVisiona.',
+    description: 'Društvene mreže, digitalno oglašavanje, digitalni ekrani, brending, web i SEO te eventi. Upoznajte usluge DeVisiona.',
   },
   '/contact': {
     title: 'Kontakt i upiti za suradnju | DeVision Split',
-    description: 'Imate ideju ili projekt? Javite se DeVisionu putem obrasca, na deni@devision.hr ili +385 99 604 7635. Razgovarajmo o vašem brendu.',
+    description: 'Imate ideju ili projekt? Javite se DeVisionu putem obrasca, na info@devision.hr ili +385 99 604 7635. Razgovarajmo o vašem brendu.',
   },
   '/privatnost': {
     title: 'Obavijest o privatnosti | DeVision',
@@ -42,7 +42,7 @@ export const businessData = {
   logo: `${SITE_URL}/brand-logo.png`,
   image: SHARE_IMAGE,
   description: pages['/'].description,
-  email: 'deni@devision.hr',
+  email: 'info@devision.hr',
   telephone: '+385996047635',
   address: {
     '@type': 'PostalAddress',

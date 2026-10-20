@@ -1,4 +1,5 @@
 const services = {
+  'digital-screens': 'Digitalni ekrani',
   'social-content': 'Društvene mreže i sadržaj',
   'digital-marketing': 'Digitalni marketing i oglašavanje',
   branding: 'Brending i strategija',
@@ -74,7 +75,7 @@ export async function onRequest({ request, env }) {
   if (Object.keys(errors).length) return respond(400, 'Provjerite označena polja.', { errors });
 
   if (!env.RESEND_API_KEY || !env.CONTACT_FROM_EMAIL || !env.TURNSTILE_SECRET_KEY || !env.TURNSTILE_SITE_KEY) {
-    return respond(503, 'Slanje trenutačno nije dostupno. Javite nam se na deni@devision.hr.');
+    return respond(503, 'Slanje trenutačno nije dostupno. Javite nam se na info@devision.hr.');
   }
   const token = field('turnstileToken');
   if (!token || token.length > 2048) return respond(400, 'Potvrdite zaštitu od neželjenih poruka.');
@@ -106,7 +107,7 @@ export async function onRequest({ request, env }) {
       },
       body: JSON.stringify({
         from: env.CONTACT_FROM_EMAIL,
-        to: ['deni@devision.hr'],
+        to: ['info@devision.hr'],
         reply_to: email,
         subject: `Novi upit s weba – ${name}`,
         text: [
@@ -126,12 +127,12 @@ export async function onRequest({ request, env }) {
       signal: AbortSignal.timeout(10000),
     });
     if (!sent.ok) {
-      return respond(sent.status === 429 ? 429 : 502, 'Slanje nije uspjelo. Pokušajte kasnije ili pišite na deni@devision.hr.');
+      return respond(sent.status === 429 ? 429 : 502, 'Slanje nije uspjelo. Pokušajte kasnije ili pišite na info@devision.hr.');
     }
     const receipt = await sent.json();
     if (!receipt.id) throw new Error('missing receipt');
     return respond(200, 'Hvala! Vaš je upit poslan. Javit ćemo vam se uskoro.');
   } catch {
-    return respond(502, 'Slanje nije moguće potvrditi. Pokušajte ponovno ili pišite na deni@devision.hr.');
+    return respond(502, 'Slanje nije moguće potvrditi. Pokušajte ponovno ili pišite na info@devision.hr.');
   }
 }

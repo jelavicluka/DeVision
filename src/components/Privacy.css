@@ -11,7 +11,7 @@
 
 .privacy-page__header > span {
   color: var(--brand-pink);
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--desktop-font-scale));
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -19,7 +19,7 @@
 .privacy-page h1 {
   margin: 1.5rem 0;
   color: var(--brand-yellow);
-  font-size: clamp(2.6rem, 7vw, 6rem);
+  font-size: calc(clamp(2.6rem, 7vw, 6rem) * var(--desktop-font-scale));
   letter-spacing: -0.055em;
   line-height: 1.02;
 }
@@ -27,7 +27,7 @@
 .privacy-page__header p {
   max-width: 55ch;
   color: var(--color-muted);
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-size: calc(clamp(1rem, 2vw, 1.2rem) * var(--desktop-font-scale));
   line-height: 1.7;
 }
 
@@ -47,7 +47,7 @@
 
 .privacy-page h2 {
   margin: 0 0 1.25rem;
-  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  font-size: calc(clamp(1.15rem, 2.5vw, 1.5rem) * var(--desktop-font-scale));
   letter-spacing: -0.025em;
   line-height: 1.4;
 }
@@ -55,7 +55,7 @@
 .privacy-page__content p,
 .privacy-page li {
   color: var(--color-muted);
-  font-size: 1rem;
+  font-size: calc(1rem * var(--desktop-font-scale));
   line-height: 1.85;
   overflow-wrap: anywhere;
 }

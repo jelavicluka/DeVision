@@ -14,6 +14,7 @@
   --brand-pink: #ff3cb4;
   --brand-yellow: #fffcaf;
   --navbar-height: 100px;
+  --desktop-font-scale: 1;
   font-family: 'Poppins', Arial, sans-serif;
   color: var(--color-text);
   background: var(--color-background);
@@ -44,6 +45,7 @@ html {
 }
 
 body {
+  font-size: calc(1rem * var(--desktop-font-scale));
   overflow-x: hidden;
   margin: 0;
   min-width: 320px;
@@ -71,6 +73,12 @@ a {
 :focus-visible {
   outline: 2px solid var(--color-text);
   outline-offset: 4px;
+}
+
+@media (min-width: 761px) {
+  :root {
+    --desktop-font-scale: 0.8415;
+  }
 }
 
 @media (max-width: 1000px) {

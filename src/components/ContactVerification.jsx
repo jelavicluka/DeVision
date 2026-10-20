@@ -48,11 +48,11 @@ export default function ContactVerification({ onVerify, resetKey }) {
           'expired-callback': () => onVerify(''),
           'error-callback': () => {
             onVerify('');
-            setError('Provjera zaštite nije dostupna. Osvježite stranicu ili pišite na deni@devision.hr.');
+            setError('Provjera zaštite nije dostupna. Osvježite stranicu ili pišite na info@devision.hr.');
           },
         });
       } catch {
-        if (!cancelled) setError('Provjera zaštite nije dostupna. Osvježite stranicu ili pišite na deni@devision.hr.');
+        if (!cancelled) setError('Provjera zaštite nije dostupna. Osvježite stranicu ili pišite na info@devision.hr.');
       }
     }
     setup();

@@ -14,7 +14,7 @@ export default function Privacy() {
         <section aria-labelledby="privacy-controller">
           <h2 id="privacy-controller">01 / Tko obrađuje vaše podatke?</h2>
           <p>Voditelj obrade je <strong>DEVISION 1 d.o.o. za usluge</strong>, Put Brodarice 6, 21000 Split, Hrvatska, OIB: 90298379158, MBS: 060519275.</p>
-          <p>Za pitanja o privatnosti i ostvarivanje svojih prava pišite na <a href="mailto:deni@devision.hr">deni@devision.hr</a>.</p>
+          <p>Za pitanja o privatnosti i ostvarivanje svojih prava pišite na <a href="mailto:info@devision.hr">info@devision.hr</a>.</p>
         </section>
 
         <section aria-labelledby="privacy-data">
@@ -37,14 +37,14 @@ export default function Privacy() {
 
         <section aria-labelledby="privacy-providers">
           <h2 id="privacy-providers">04 / Tko može pristupiti podacima?</h2>
-          <p>Upit primamo u poslovni sandučić deni@devision.hr. Podacima pristupaju osobe kojima su potrebni za odgovor i održavanje usluga, u okviru njihovih ovlasti.</p>
+          <p>Upit primamo u poslovni sandučić info@devision.hr. Podacima pristupaju osobe kojima su potrebni za odgovor i održavanje usluga, u okviru njihovih ovlasti.</p>
           <ul>
             <li><strong>Cloudflare:</strong> hosting, isporuka i zaštita stranice te Turnstile provjera protiv automatiziranog slanja. Radi provjere obrasca Cloudflareu se prosljeđuju verifikacijski token i IP adresa posjetitelja. Više u <a href="https://www.cloudflare.com/privacypolicy/">Cloudflareovoj obavijesti o privatnosti</a>.</li>
             <li><strong>Resend (Plus Five Five, Inc.):</strong> slanje sadržaja obrasca na našu e-mail adresu. Uvjeti obrade dostupni su u <a href="https://resend.com/legal/dpa">Resendovu ugovoru o obradi podataka</a>.</li>
             <li><strong>Pružatelj poslovne e-pošte:</strong> zaprimanje i pohrana upita u našem sandučiću.</li>
             <li><strong>Google Fonts:</strong> učitavanje fonta Poppins s Googleovih poslužitelja. Preglednik pritom Googleu šalje tehničke podatke potrebne za zahtjev, uključujući IP adresu. Više u <a href="https://policies.google.com/privacy?hl=hr">Googleovim pravilima privatnosti</a>.</li>
           </ul>
-          <p>Neki pružatelji obrađuju podatke i izvan Europskoga gospodarskog prostora, uključujući SAD. Za takve prijenose primjenjuju se odgovarajući mehanizmi zaštite prema GDPR-u; Resendov ugovor predviđa standardne ugovorne klauzule Europske komisije. Informacije o primjenjivim zaštitnim mjerama možete zatražiti na deni@devision.hr, a dodatne informacije dostupne su u dokumentima navedenih pružatelja.</p>
+          <p>Neki pružatelji obrađuju podatke i izvan Europskoga gospodarskog prostora, uključujući SAD. Za takve prijenose primjenjuju se odgovarajući mehanizmi zaštite prema GDPR-u; Resendov ugovor predviđa standardne ugovorne klauzule Europske komisije. Informacije o primjenjivim zaštitnim mjerama možete zatražiti na info@devision.hr, a dodatne informacije dostupne su u dokumentima navedenih pružatelja.</p>
         </section>
 
         <section aria-labelledby="privacy-retention">
@@ -58,7 +58,7 @@ export default function Privacy() {
           <h2 id="privacy-rights">06 / Koja prava imate?</h2>
           <p>Možete zatražiti pristup svojim podacima i njihov ispravak, a pod uvjetima propisanim GDPR-om i brisanje ili ograničenje obrade. Kada se obrada temelji na ugovoru i provodi automatizirano, možete ostvariti pravo na prenosivost podataka.</p>
           <p>Na obradu koja se temelji na legitimnom interesu možete uložiti prigovor iz razloga povezanih s vašom posebnom situacijom. Prava nisu apsolutna; primjerice, obveza čuvanja određenog dokumenta može ograničiti pravo na brisanje.</p>
-          <p>Zahtjev pošaljite na <a href="mailto:deni@devision.hr">deni@devision.hr</a>. Odgovorit ćemo bez nepotrebnog odgađanja, u pravilu u roku od mjesec dana. Ako je zbog složenosti zahtjeva potrebno dopušteno produljenje roka, obavijestit ćemo vas. Po potrebi možemo tražiti dodatne podatke radi provjere identiteta.</p>
+          <p>Zahtjev pošaljite na <a href="mailto:info@devision.hr">info@devision.hr</a>. Odgovorit ćemo bez nepotrebnog odgađanja, u pravilu u roku od mjesec dana. Ako je zbog složenosti zahtjeva potrebno dopušteno produljenje roka, obavijestit ćemo vas. Po potrebi možemo tražiti dodatne podatke radi provjere identiteta.</p>
           <p>Ako smatrate da obrada krši vaša prava, možete podnijeti pritužbu <a href="https://azop.hr/">Agenciji za zaštitu osobnih podataka (AZOP)</a>.</p>
         </section>
 

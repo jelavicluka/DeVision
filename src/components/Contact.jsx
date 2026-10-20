@@ -116,7 +116,7 @@ const Contact = () => {
       setStatusType('success');
     } catch (error) {
       setStatus(error.name === 'TimeoutError' || error instanceof TypeError || error instanceof SyntaxError
-        ? 'Slanje nije moguće potvrditi. Pokušajte ponovno ili pišite na deni@devision.hr.'
+        ? 'Slanje nije moguće potvrditi. Pokušajte ponovno ili pišite na info@devision.hr.'
         : error.message);
       setStatusType('error');
     } finally {
@@ -147,7 +147,7 @@ const Contact = () => {
           <dl className="contact-details__list">
             <div>
               <dt>E-mail</dt>
-              <dd><a href="mailto:deni@devision.hr">deni@devision.hr</a></dd>
+              <dd><a href="mailto:info@devision.hr">info@devision.hr</a></dd>
             </div>
             <div>
               <dt>Telefon</dt>
@@ -174,7 +174,7 @@ const Contact = () => {
             <span>Projektni upit</span>
             <p>Polja označena zvjezdicom su obavezna.</p>
           </div>
-          <noscript>Za slanje obrasca uključite JavaScript ili nam pišite na <a href="mailto:deni@devision.hr">deni@devision.hr</a>.</noscript>
+          <noscript>Za slanje obrasca uključite JavaScript ili nam pišite na <a href="mailto:info@devision.hr">info@devision.hr</a>.</noscript>
 
           <fieldset className="contact-form__fields" disabled={isSending}>
           <legend className="contact-form__visually-hidden">Podaci za projektni upit</legend>
@@ -253,6 +253,7 @@ const Contact = () => {
                 <option value="digital-marketing">Digitalni marketing i oglašavanje</option>
                 <option value="branding">Brending i strategija</option>
                 <option value="media-design">Dizajn i medijsko oglašavanje</option>
+                <option value="digital-screens">Digitalni ekrani</option>
                 <option value="web-seo">Web i SEO</option>
                 <option value="events">Eventi i aktivacije</option>
                 <option value="other">Nešto drugo</option>

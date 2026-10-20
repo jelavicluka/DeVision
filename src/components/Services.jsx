@@ -37,6 +37,14 @@ const services = [
     outcome: 'Snažna i dosljedna vizualna prisutnost ondje gdje je publika doista može primijetiti.'
   },
   {
+    id: 'digitalni-ekrani',
+    category: 'Vidljivost u prostoru',
+    title: 'Digitalni ekrani',
+    description: 'Dovedite svoj brend pred publiku kroz oglašavanje na digitalnim ekranima. Planiramo kampanje koje povezuju atraktivan sadržaj i oglasne pozicije u svakodnevnom okruženju vaše publike.',
+    deliverables: ['Planiranje kampanje prema ciljevima brenda', 'Odabir oglasnih pozicija', 'Priprema i prilagodba vizualnog sadržaja', 'Zakup oglasnog prostora'],
+    outcome: 'Prepoznatljiva prisutnost brenda i poruka koja privlači pažnju na mjestima gdje se publika kreće i zadržava.'
+  },
+  {
     id: 'web-seo',
     category: 'Digitalno iskustvo',
     title: 'Web i SEO',

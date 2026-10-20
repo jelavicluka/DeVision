@@ -15,7 +15,7 @@
   box-shadow: 0 0.35rem 1.25rem rgba(0, 0, 0, 0.28);
   color: var(--scroll-top-yellow);
   font-family: 'Poppins', Arial, sans-serif;
-  font-size: 1.35rem;
+  font-size: calc(1.35rem * var(--desktop-font-scale));
   font-weight: 600;
   line-height: 1;
   place-items: center;
@@ -59,7 +59,7 @@
     bottom: 1.15rem;
     width: 3.15rem;
     height: 3.15rem;
-    font-size: 1.2rem;
+    font-size: calc(1.2rem * var(--desktop-font-scale));
   }
 }
 

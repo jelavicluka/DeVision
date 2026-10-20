@@ -28,7 +28,7 @@
 .contact-form__heading > span {
   display: block;
   color: var(--contact-pink);
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--desktop-font-scale));
   letter-spacing: 0.2em;
   text-transform: uppercase;
 }
@@ -46,7 +46,7 @@
 
 .contact-hero h1 {
   margin: 0;
-  font-size: min(13cqw, 7.5rem);
+  font-size: calc(min(13cqw, 7.5rem) * var(--desktop-font-scale));
   color: var(--contact-yellow);
   font-weight: 700;
   letter-spacing: -0.05em;
@@ -59,7 +59,7 @@
   max-width: 540px;
   margin: 0 0 0.25rem auto;
   color: #fff;
-  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  font-size: calc(clamp(1.05rem, 1.6vw, 1.3rem) * var(--desktop-font-scale));
   line-height: 1.65;
   opacity: 0;
   animation: contact-fade-up 0.75s ease 0.2s forwards;
@@ -83,7 +83,7 @@
   max-width: 380px;
   margin: 1rem 0 0;
   color: rgba(255, 255, 255, 0.76);
-  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  font-size: calc(clamp(1rem, 1.3vw, 1.15rem) * var(--desktop-font-scale));
   line-height: 1.65;
 }
 
@@ -101,7 +101,7 @@
 .contact-details dt {
   margin-bottom: 0.65rem;
   color: var(--contact-pink);
-  font-size: 0.68rem;
+  font-size: calc(0.68rem * var(--desktop-font-scale));
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -116,7 +116,7 @@
 }
 
 .contact-details dd a {
-  font-size: clamp(1.3rem, 2.1vw, 1.9rem);
+  font-size: calc(clamp(1.3rem, 2.1vw, 1.9rem) * var(--desktop-font-scale));
   letter-spacing: -0.035em;
 }
 
@@ -139,7 +139,7 @@
   gap: 1rem;
   padding: 0.9rem 1rem;
   background: rgba(255, 255, 255, 0.055);
-  font-size: 1rem;
+  font-size: calc(1rem * var(--desktop-font-scale));
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -174,7 +174,7 @@
 .contact-form__heading p {
   margin: 0;
   color: rgba(255, 255, 255, 0.66);
-  font-size: 0.78rem;
+  font-size: calc(0.78rem * var(--desktop-font-scale));
 }
 
 .contact-form__grid {
@@ -196,7 +196,7 @@
 .form-field label {
   margin-bottom: 0.75rem;
   color: rgba(255, 255, 255, 0.72);
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--desktop-font-scale));
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -211,7 +211,7 @@
   outline: 0;
   background: rgba(255, 255, 255, 0.055);
   color: #fff;
-  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  font-size: calc(clamp(1.05rem, 1.5vw, 1.25rem) * var(--desktop-font-scale));
   transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -249,7 +249,7 @@
   display: block;
   margin-top: 0.55rem;
   color: #c64242;
-  font-size: 0.78rem;
+  font-size: calc(0.78rem * var(--desktop-font-scale));
   line-height: 1.4;
 }
 
@@ -270,7 +270,7 @@
 
 .form-consent label {
   color: var(--color-muted);
-  font-size: 0.82rem;
+  font-size: calc(0.82rem * var(--desktop-font-scale));
   line-height: 1.5;
 }
 
@@ -302,7 +302,7 @@
   background: var(--contact-yellow);
   color: #000;
   cursor: pointer;
-  font-size: 0.78rem;
+  font-size: calc(0.78rem * var(--desktop-font-scale));
   font-weight: 600;
   letter-spacing: 0.11em;
   text-transform: uppercase;
@@ -316,7 +316,7 @@
   border-radius: 50%;
   background: #000;
   color: var(--contact-yellow);
-  font-size: 1.2rem;
+  font-size: calc(1.2rem * var(--desktop-font-scale));
   line-height: 1;
   place-items: center;
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
@@ -336,7 +336,7 @@
   margin: 1rem 0 0;
   padding: 0.9rem 1rem;
   background: rgba(255, 255, 255, 0.055);
-  font-size: 0.82rem;
+  font-size: calc(0.82rem * var(--desktop-font-scale));
   line-height: 1.5;
 }
 
@@ -422,7 +422,7 @@
   }
 
   .contact-hero h1 {
-    font-size: clamp(3rem, 13vw, 4.5rem);
+    font-size: calc(clamp(3rem, 13vw, 4.5rem) * var(--desktop-font-scale));
   }
 
   .contact-details,

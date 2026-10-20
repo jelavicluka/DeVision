@@ -39,7 +39,7 @@
   display: block;
   margin-bottom: 1rem;
   color: var(--color-muted);
-  font-size: 0.8rem;
+  font-size: calc(0.8rem * var(--desktop-font-scale));
   letter-spacing: 0.22em;
   text-transform: uppercase;
 }
@@ -47,7 +47,7 @@
 .showcase-heading h2 {
   margin: 0;
   color: var(--color-text);
-  font-size: clamp(4rem, 10vw, 9rem);
+  font-size: calc(clamp(4rem, 10vw, 9rem) * var(--desktop-font-scale));
   font-weight: 400;
   letter-spacing: -0.065em;
   line-height: 0.8;
@@ -57,7 +57,7 @@
   max-width: 540px;
   margin: 0 0 0.25rem auto;
   color: var(--color-muted);
-  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  font-size: calc(clamp(1.05rem, 1.7vw, 1.35rem) * var(--desktop-font-scale));
   line-height: 1.65;
 }
 
@@ -120,7 +120,7 @@
   justify-content: space-between;
   gap: 1rem;
   align-items: flex-start;
-  font-size: 0.75rem;
+  font-size: calc(0.75rem * var(--desktop-font-scale));
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -136,7 +136,7 @@
 .editorial-service-card h3 {
   max-width: 580px;
   margin: 4rem 0 1.25rem;
-  font-size: clamp(2.1rem, 4.4vw, 4.4rem);
+  font-size: calc(clamp(2.1rem, 4.4vw, 4.4rem) * var(--desktop-font-scale));
   font-weight: 400;
   letter-spacing: -0.055em;
   line-height: 0.98;
@@ -144,13 +144,13 @@
 
 .editorial-service-card--primary h3 {
   max-width: 760px;
-  font-size: clamp(3rem, 6vw, 6.5rem);
+  font-size: calc(clamp(3rem, 6vw, 6.5rem) * var(--desktop-font-scale));
 }
 
 .editorial-service-card p {
   max-width: 520px;
   margin: 0;
-  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
+  font-size: calc(clamp(0.95rem, 1.4vw, 1.15rem) * var(--desktop-font-scale));
   line-height: 1.6;
   opacity: 0.72;
 }
@@ -162,13 +162,13 @@
   align-items: center;
   padding-top: 1rem;
   border-top: 1px solid currentColor;
-  font-size: 0.8rem;
+  font-size: calc(0.8rem * var(--desktop-font-scale));
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
 .editorial-service-card__link span {
-  font-size: 1.5rem;
+  font-size: calc(1.5rem * var(--desktop-font-scale));
   line-height: 0;
   transition: transform 0.25s ease;
 }

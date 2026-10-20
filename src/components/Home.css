@@ -3,6 +3,9 @@
   --home-pink: #ff3cb4;
   --home-yellow: #fffcaf;
   --home-white: #fff;
+  --home-body-font-size: calc(clamp(1rem, 1.45cqw, 1.65rem) * var(--desktop-font-scale));
+  --home-copy-gap: clamp(1.5rem, 2.5vw, 2.75rem);
+  --home-heading-font-size: calc(clamp(2.75rem, 4.7cqw, 5.6rem) * var(--desktop-font-scale));
   overflow: hidden;
   background: var(--home-black);
   color: var(--home-white);
@@ -59,7 +62,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   top: 3.1cqw;
   left: 4.85cqw;
   color: var(--home-white);
-  font-size: 4.75cqw;
+  font-size: calc(4.75cqw * var(--desktop-font-scale));
   font-weight: 700;
 }
 
@@ -72,7 +75,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 }
 
 .home-hero h1 {
-  font-size: 6.7cqw;
+  font-size: calc(6.7cqw * var(--desktop-font-scale));
   line-height: 1;
 }
 
@@ -88,7 +91,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-hero p {
   margin-top: 3.9cqw;
-  font-size: 2.1cqw;
+  font-size: calc(2.1cqw * var(--desktop-font-scale));
   line-height: 1.25;
 }
 
@@ -134,7 +137,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 }
 
 .home-about__loader > span:last-child {
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--desktop-font-scale));
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -192,7 +195,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-about__copy h2 {
   max-width: 17ch;
-  font-size: clamp(2.75rem, 4.7cqw, 5.6rem);
+  font-size: var(--home-heading-font-size);
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1.02;
@@ -200,9 +203,9 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-about__copy p {
   max-width: 42rem;
-  margin-top: clamp(1.5rem, 2.5vw, 2.75rem);
+  margin-top: var(--home-copy-gap);
   color: var(--home-white);
-  font-size: clamp(1rem, 1.45cqw, 1.65rem);
+  font-size: var(--home-body-font-size);
   line-height: 1.45;
 }
 
@@ -213,7 +216,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-services h2 {
   color: var(--home-yellow);
-  font-size: 6.15cqw;
+  font-size: calc(6.15cqw * var(--desktop-font-scale));
 }
 
 .home-services ul {
@@ -224,7 +227,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-services li {
   padding-left: 0.55cqw;
-  font-size: 2.42cqw;
+  font-size: calc(2.42cqw * var(--desktop-font-scale));
   line-height: 1.47;
 }
 
@@ -233,7 +236,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   top: 36.4cqw;
   left: 0;
   width: max-content;
-  font-size: 2.3cqw;
+  font-size: calc(2.3cqw * var(--desktop-font-scale));
   letter-spacing: -0.025em;
 }
 
@@ -257,48 +260,34 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-social h2 {
   color: var(--home-yellow);
-  font-size: 7.15cqw;
+  font-size: var(--home-heading-font-size);
   line-height: 1;
 }
 
 .home-social p {
-  position: absolute;
-  top: 16cqw;
-  left: 0;
-  width: 58.1cqw;
-  margin-top: 0;
-  font-size: 1.88cqw;
-  line-height: 1.2;
+  margin-top: var(--home-copy-gap);
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
 }
 
-.home-social__image {
-  position: absolute;
-  top: 0;
-  right: 0;
-  display: block;
-  width: 31.65%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.home-marketing h2 {
+.home-marketing__copy {
   position: absolute;
   top: 7.35cqw;
   left: 8.8cqw;
   width: 48.5cqw;
-  color: var(--home-pink);
-  font-size: 6.4cqw;
-  line-height: 0.99;
   text-align: right;
 }
 
-.home-marketing > p {
-  position: absolute;
-  top: 8.45cqw;
-  left: 59cqw;
-  width: 31.5cqw;
-  font-size: 1.92cqw;
-  line-height: 1.27;
+.home-marketing h2 {
+  color: var(--home-pink);
+  font-size: var(--home-heading-font-size);
+  line-height: 0.99;
+}
+
+.home-marketing__copy p {
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
+  margin-top: var(--home-copy-gap);
 }
 
 .home-marketing__screens {
@@ -334,23 +323,23 @@ html:has(.home-pdf)::-webkit-scrollbar {
   text-align: center;
 }
 
-.home-branding h2 {
+.home-branding__copy {
   position: absolute;
   top: 5.9cqw;
-  right: 0;
-  left: 0;
+  left: 20.5cqw;
+  width: 59cqw;
+}
+
+.home-branding h2 {
   color: var(--home-yellow);
-  font-size: 8.15cqw;
+  font-size: var(--home-heading-font-size);
   line-height: 0.97;
 }
 
 .home-branding p {
-  position: absolute;
-  top: 24.3cqw;
-  left: 20.5cqw;
-  width: 59cqw;
-  font-size: 1.76cqw;
-  line-height: 1.25;
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
+  margin-top: var(--home-copy-gap);
 }
 
 .home-branding img {
@@ -373,15 +362,15 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-advertising h2 {
   color: var(--home-pink);
-  font-size: 6.25cqw;
+  font-size: var(--home-heading-font-size);
   line-height: 0.98;
 }
 
 .home-advertising p {
-  margin-top: 2.6cqw;
+  margin-top: var(--home-copy-gap);
   width: 39.3cqw;
-  font-size: 1.94cqw;
-  line-height: 1.17;
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
 }
 
 .home-advertising__image {
@@ -394,28 +383,70 @@ html:has(.home-pdf)::-webkit-scrollbar {
   object-fit: cover;
 }
 
+.home-advertising__image {
+  overflow: hidden;
+  aspect-ratio: 1010 / 838;
+}
+
+/* Crop to the Joker campaigns and exclude the collage's white outer border. */
+.home-advertising__image img {
+  display: block;
+  width: 102%;
+  max-width: none;
+  height: auto;
+  margin-top: -43%;
+  margin-left: -1%;
+}
+
+.home-advertising__gallery {
+  display: grid;
+  width: 100%;
+  max-width: 500px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1cqw, 1rem);
+}
+
+.home-advertising__gallery > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1010 / 838;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.home-advertising__gallery .home-advertising__image {
+  grid-column: 1 / -1;
+  position: static;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  border-radius: 0.5rem;
+}
+
 .home-web {
   text-align: center;
 }
 
-.home-web h2 {
+.home-web__copy {
   position: absolute;
   top: 5.9cqw;
-  right: 0;
-  left: 0;
+  left: 13.5cqw;
+  width: 73cqw;
+}
+
+.home-web h2 {
   color: var(--home-yellow);
-  font-size: 10.7cqw;
+  font-size: var(--home-heading-font-size);
   font-weight: 800;
   line-height: 1;
 }
 
 .home-web p {
-  position: absolute;
-  top: 18cqw;
-  left: 13.5cqw;
-  width: 73cqw;
-  font-size: 1.81cqw;
-  line-height: 1.25;
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
+  margin-top: var(--home-copy-gap);
 }
 
 .home-web img {
@@ -515,14 +546,14 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-events h2 {
   color: var(--home-pink);
-  font-size: 6.45cqw;
+  font-size: var(--home-heading-font-size);
   line-height: 1.04;
 }
 
 .home-events p {
-  margin-top: 0.6cqw;
-  font-size: 1.88cqw;
-  line-height: 1.2;
+  margin-top: var(--home-copy-gap);
+  font-size: var(--home-body-font-size);
+  line-height: 1.45;
 }
 
 .home-closing {
@@ -532,7 +563,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-closing__logo {
   color: var(--home-white);
-  font-size: 8.85cqw;
+  font-size: calc(8.85cqw * var(--desktop-font-scale));
   font-weight: 700;
 }
 
@@ -613,7 +644,133 @@ html:has(.home-pdf)::-webkit-scrollbar {
   transition-delay: 0.44s;
 }
 
+/* Keep copy and imagery in the same layout flow as their sizes change. */
+@media (min-width: 761px) {
+  .home-social,
+  .home-advertising,
+  .home-events {
+    display: grid;
+    aspect-ratio: auto;
+    align-items: center;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    gap: 6cqw;
+    padding: 5cqw 5.55cqw;
+  }
+
+  .home-social__copy,
+  .home-advertising__copy,
+  .home-events__copy {
+    position: static;
+    width: 100%;
+    text-align: left;
+  }
+
+  .home-social p,
+  .home-advertising p,
+  .home-events p {
+    width: auto;
+    max-width: 52ch;
+  }
+
+  .home-social,
+  .home-advertising {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+
+  .home-social__copy,
+  .home-advertising__copy {
+    max-width: 36rem;
+    justify-self: end;
+  }
+
+  .home-social .social-feeds {
+    position: static;
+    width: 100%;
+    max-width: 440px;
+    padding: 0;
+  }
+
+  .home-advertising__image {
+    position: static;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    aspect-ratio: 1010 / 838;
+  }
+
+  .home-events {
+    grid-template-columns: 39.532cqw minmax(0, 1fr);
+  }
+
+  .home-events__gallery {
+    position: relative;
+    top: auto;
+    left: auto;
+  }
+
+  .home-marketing,
+  .home-branding,
+  .home-web {
+    display: flex;
+    aspect-ratio: auto;
+    align-items: center;
+    flex-direction: column;
+    gap: clamp(2rem, 3.5cqw, 4.5rem);
+    padding: 5cqw 5.55cqw;
+  }
+
+  .home-marketing__copy,
+  .home-branding__copy,
+  .home-web__copy {
+    position: static;
+    width: 100%;
+    max-width: 72rem;
+    text-align: center;
+  }
+
+  .home-marketing__copy p,
+  .home-branding__copy p,
+  .home-web__copy p {
+    max-width: 65ch;
+    margin-inline: auto;
+  }
+
+  .home-marketing__screens {
+    position: static;
+    display: grid;
+    width: 100%;
+    max-width: 1200px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5cqw;
+  }
+
+  .home-marketing__screen {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.24;
+  }
+
+  .home-branding > img,
+  .home-web > img {
+    position: static;
+    width: 100%;
+    max-width: 1400px;
+    height: auto;
+    aspect-ratio: 3.5;
+    object-fit: cover;
+  }
+}
+
 @media (max-width: 760px) {
+  .home-advertising__gallery {
+    margin: 2.5rem auto 1.5rem;
+  }
+
+  .home-pdf { --home-copy-gap: 2rem; }
+
+  .home-marketing__copy,
+  .home-branding__copy,
+  .home-web__copy { position: static; width: auto; text-align: left; }
   .home-slide {
     display: flex;
     min-height: 100svh;
@@ -624,13 +781,13 @@ html:has(.home-pdf)::-webkit-scrollbar {
   }
 
   .home-slide h2 {
-    font-size: clamp(2.55rem, 12vw, 4.4rem);
+    font-size: calc(clamp(2.55rem, 12vw, 4.4rem) * var(--desktop-font-scale));
     line-height: 0.98;
   }
 
   .home-slide p,
   .home-slide li {
-    font-size: 1rem;
+    font-size: calc(1rem * var(--desktop-font-scale));
     line-height: 1.55;
   }
 
@@ -643,7 +800,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   .home-hero__logo {
     top: 1.75rem;
     left: 1.5rem;
-    font-size: 2.35rem;
+    font-size: calc(2.35rem * var(--desktop-font-scale));
   }
 
   .home-hero__copy {
@@ -651,7 +808,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   }
 
   .home-hero h1 {
-    font-size: clamp(2.35rem, 12vw, 4.4rem);
+    font-size: calc(clamp(2.35rem, 12vw, 4.4rem) * var(--desktop-font-scale));
   }
 
   .home-hero p {
@@ -659,7 +816,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
     margin-right: auto;
     margin-top: 1.75rem;
     margin-left: auto;
-    font-size: 1rem;
+    font-size: calc(1rem * var(--desktop-font-scale));
   }
 
   .home-about {
@@ -683,15 +840,15 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
   .home-about__copy h2 {
     max-width: 15ch;
-    font-size: clamp(2rem, 9vw, 3.2rem);
+    font-size: calc(clamp(2rem, 9vw, 3.2rem) * var(--desktop-font-scale));
     line-height: 1.04;
   }
 
   .home-about__copy p {
     width: auto;
-    margin-top: 1.25rem;
-    font-size: 0.95rem;
-    line-height: 1.5;
+    margin-top: var(--home-copy-gap);
+    font-size: 1rem;
+    line-height: 1.55;
   }
 
   .home-services {
@@ -720,7 +877,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   .home-services h3 {
     position: static;
     margin-top: 3rem;
-    font-size: 1.35rem;
+    font-size: calc(1.35rem * var(--desktop-font-scale));
   }
 
   .home-services__clients {
@@ -742,7 +899,6 @@ html:has(.home-pdf)::-webkit-scrollbar {
     margin-top: 2rem;
   }
 
-  .home-social__image,
   .home-advertising__image {
     position: relative;
     top: auto;
@@ -759,7 +915,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   }
 
   .home-marketing h2,
-  .home-marketing > p,
+  .home-marketing__copy p,
   .home-branding h2,
   .home-branding p,
   .home-web h2,
@@ -773,7 +929,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
     color: var(--home-pink);
   }
 
-  .home-marketing > p,
+  .home-marketing__copy p,
   .home-branding p,
   .home-web p {
     margin-top: 2rem;
@@ -850,7 +1006,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
   }
 
   .home-closing__logo {
-    font-size: clamp(4.5rem, 23vw, 7rem);
+    font-size: calc(clamp(4.5rem, 23vw, 7rem) * var(--desktop-font-scale));
   }
 }
 

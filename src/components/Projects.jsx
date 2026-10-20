@@ -2,19 +2,23 @@ import './Projects.css';
 import bodyClinique from '../assets/project-logos/body-clinique-dark.png';
 import cakeSymphony from '../assets/project-logos/cake-symphony-dark.png';
 import chevapHouse from '../assets/project-logos/chevap-house-dark.png';
-import heva from '../assets/project-logos/heva-dark.png';
 import joker from '../assets/project-logos/joker-dark.png';
-import level from '../assets/project-logos/level-dark.png';
 import sora from '../assets/project-logos/sora-dark.png';
+import fitFood from '../assets/project-logos/fit-food-2-go-dark.png';
+import ilPrimitivo from '../assets/project-logos/il-primitivo-dark.png';
+import robot from '../assets/project-logos/robot-dark.png';
+import zola from '../assets/project-logos/zola-dark.png';
 
 const clients = [
   { id: 'joker-fitness', title: 'Joker Fitness', logo: joker },
   { id: 'chevap-house', title: 'Chevap House', logo: chevapHouse },
-  { id: 'heva', title: 'HEVA', logo: heva },
   { id: 'sora', title: 'Sora Sushi & Cocktail Bar', logo: sora },
   { id: 'the-body-clinique', title: 'The Body Clinique', logo: bodyClinique },
   { id: 'cake-symphony', title: 'Cake Symphony', logo: cakeSymphony },
-  { id: 'level', title: 'Level', logo: level },
+  { id: 'fit-food-2-go', title: 'Fit Food 2 Go', logo: fitFood },
+  { id: 'il-primitivo', title: 'Il Primitivo Pizzeria', logo: ilPrimitivo },
+  { id: 'robot', title: 'Robot – dnevne marende', logo: robot },
+  { id: 'zola', title: 'Zola – Play and More', logo: zola },
 ];
 
 const rows = [

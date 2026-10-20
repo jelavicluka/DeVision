@@ -34,7 +34,7 @@ const Footer = () => {
               </div>
               <div className="contact-item">
                 <FontAwesomeIcon icon={faEnvelope} color="white" size="2x" className="icon" />
-                <a href="mailto:deni@devision.hr">deni@devision.hr</a>
+                <a href="mailto:info@devision.hr">info@devision.hr</a>
               </div>
               <div className='contact-icons'>
                 <IconsSocial size="3x" />

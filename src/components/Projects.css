@@ -14,7 +14,7 @@
 .home-clients__heading h2 {
   color: #fffcaf;
   max-width: 82cqw;
-  font-size: 5.3cqw;
+  font-size: var(--home-heading-font-size);
   font-weight: 700;
   letter-spacing: -0.05em;
   line-height: 0.95;
@@ -96,7 +96,7 @@
 
   .home-clients__heading h2 {
     max-width: 10ch;
-    font-size: clamp(2.65rem, 13vw, 4rem);
+    font-size: calc(clamp(2.65rem, 13vw, 4rem) * var(--desktop-font-scale));
   }
 
   .clients-marquees {

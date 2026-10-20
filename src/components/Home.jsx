@@ -2,14 +2,16 @@ import { useEffect, useRef, useState } from 'react';
 import './Home.css';
 import Logo from './Logo';
 import Projects from './Projects';
+import SocialFeeds from './SocialFeeds';
 
 import aboutVideo from '../assets/video/business-marketing.web.mp4';
 import aboutVideoVertical from '../assets/video/business-marketing-vertical.web.mp4';
-import socialPasta from '../assets/home/social-pasta.jpeg';
 import marketingJuly from '../assets/home/marketing-july.png';
 import marketingAugust from '../assets/home/marketing-august.png';
 import brandingChevap from '../assets/home/branding-chevap.png';
 import advertisingCollage from '../assets/home/advertising-collage.png';
+import digitalScreenShopping from '../assets/home/digital-screen-shopping.webp';
+import digitalScreensFitness from '../assets/home/digital-screens-fitness.webp';
 import webWorkspace from '../assets/home/web-workspace.jpeg';
 import eventLaunch from '../assets/home/event-launch.jpeg';
 import eventInterview from '../assets/home/event-interview.jpeg';
@@ -125,16 +127,18 @@ const Home = () => {
           copywriting, community management i influencer suradnje.
         </p>
       </div>
-      <img className="home-social__image" src={socialPasta} alt="Kreativni sadržaj za restoran Level" />
+      <SocialFeeds />
     </section>
 
     <section id="digitalni-marketing" className="home-slide home-marketing" aria-labelledby="home-marketing-title">
-      <h2 id="home-marketing-title">DIGITALNI<br />MARKETING I<br />OGLAŠAVANJE</h2>
+      <div className="home-marketing__copy">
+      <h2 id="home-marketing-title">DIGITALNI MARKETING I<br />OGLAŠAVANJE</h2>
       <p>
         Planiramo i vodimo digitalne kampanje prilagođene ciljevima, publici i budžetu svakog brenda kroz Meta i
         Google oglašavanje, newsletter i email marketing, kontinuiranu optimizaciju kampanja te analizu i
         izvještavanje rezultata.
       </p>
+      </div>
       <div className="home-marketing__screens" aria-label="Primjeri rezultata digitalnih kampanja">
         <div className="home-marketing__screen">
           <img src={marketingJuly} alt="9.216 interakcija u srpnju" />
@@ -146,11 +150,13 @@ const Home = () => {
     </section>
 
     <section id="brending" className="home-slide home-branding" aria-labelledby="home-branding-title">
+      <div className="home-branding__copy">
       <h2 id="home-branding-title">BRENDING I<br />STRATEGIJA</h2>
       <p>
         Gradimo prepoznatljiv i dosljedan identitet brenda kroz razvoj strategije, pozicioniranje, vizualni identitet,
         logo i brand elemente, definiranje tone of voicea te osmišljavanje komunikacijskog koncepta.
       </p>
+      </div>
       <img src={brandingChevap} alt="Vizualni identitet brenda Chevap" />
     </section>
 
@@ -160,18 +166,27 @@ const Home = () => {
         <p>
           Oblikujemo vizualnu komunikaciju brenda te planiramo i pronalazimo najbolje oglasne pozicije kroz izradu
           grafičkih i kampanjskih materijala, planiranje i zakup oglasnog prostora, billboard i citylight oglašavanje,
-          digitalne ekrane, indoor i outdoor kampanje te promotivne materijale.
+          digitalne ekrane, indoor i outdoor kampanje, digitalno oglašavanje na frekventnim lokacijama te izradu
+          promotivnih materijala.
         </p>
       </div>
-      <img className="home-advertising__image" src={advertisingCollage} alt="Outdoor kampanje za HEVA i Joker" />
+      <div className="home-advertising__gallery" aria-label="Digitalni ekrani i outdoor kampanje">
+        <div className="home-advertising__image">
+          <img src={advertisingCollage} alt="Outdoor kampanje za Fitness Centar Joker" loading="lazy" decoding="async" />
+        </div>
+        <img className="home-advertising__screen" src={digitalScreenShopping} alt="Digitalni oglasni ekran u shopping centru" loading="lazy" decoding="async" />
+        <img className="home-advertising__fitness" src={digitalScreensFitness} alt="Digitalni ekrani uz prostor za trening u fitness centru" loading="lazy" decoding="async" />
+      </div>
     </section>
 
     <section id="web-seo" className="home-slide home-web" aria-labelledby="home-web-title">
+      <div className="home-web__copy">
       <h2 id="home-web-title">WEB I SEO</h2>
       <p>
         Kreiramo moderne, funkcionalne i vizualno usklađene web stranice i webshopove te povećavamo njihovu online
         vidljivost kroz landing stranice, UX/UI dizajn, SEO optimizaciju i uređivanje Google Business profila.
       </p>
+      </div>
       <img src={webWorkspace} alt="Razvoj moderne web stranice" />
     </section>
 

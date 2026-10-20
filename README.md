@@ -20,7 +20,7 @@ npm test
 ## Cloudflare Pages i kontaktni obrazac
 
 Obrazac šalje `POST /api/contact`. Cloudflare Pages funkcija provjerava podatke i
-Turnstile token, zatim šalje poruku preko Resenda na `deni@devision.hr`. Odgovor na
+Turnstile token, zatim šalje poruku preko Resenda na `info@devision.hr`. Odgovor na
 primljeni e-mail ide posjetitelju putem polja Reply-To. API ključ nikad ne ide u
 preglednik. Bez konfiguracije slanje je onemogućeno uz poruku s izravnom adresom.
 

@@ -46,7 +46,7 @@
 
 .footer-logo .logo-mark {
   color: #fff;
-  font-size: 6rem;
+  font-size: calc(6rem * var(--desktop-font-scale));
 }
 
 .footer-logo a {
@@ -63,7 +63,7 @@
 
 .contact-section h3 {
   color: var(--brand-pink);
-  font-size: 2.5rem;
+  font-size: calc(2.5rem * var(--desktop-font-scale));
   font-weight: 700;
   letter-spacing: -0.04em;
   margin-bottom: 1rem;
@@ -84,7 +84,7 @@
 .contact-item a {
   color: #fff;
   text-decoration: none;
-  font-size: 1.9rem;
+  font-size: calc(1.9rem * var(--desktop-font-scale));
   font-weight: 400;
   transition: color 0.3s ease;
 }
@@ -117,7 +117,7 @@
 .footer-nav a {
   color: var(--brand-yellow);
   text-decoration: none;
-  font-size: clamp(2.75rem, 4.5vw, 4.75rem);
+  font-size: calc(clamp(2.75rem, 4.5vw, 4.75rem) * var(--desktop-font-scale));
   font-weight: 700;
   letter-spacing: -0.045em;
   line-height: 1;
@@ -142,7 +142,7 @@
 
 .footer-bottom p {
   color: rgba(255, 255, 255, 0.64);
-  font-size: 0.75rem;
+  font-size: calc(0.75rem * var(--desktop-font-scale));
   font-weight: 400;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -152,7 +152,7 @@
   display: inline-block;
   padding: 0.5rem;
   color: var(--color-muted);
-  font-size: 0.8rem;
+  font-size: calc(0.8rem * var(--desktop-font-scale));
   text-underline-offset: 0.25em;
 }
 
@@ -176,20 +176,20 @@
   }
 
   .footer-nav a {
-    font-size: 3.5rem;
+    font-size: calc(3.5rem * var(--desktop-font-scale));
   }
 
   .footer-logo .logo-mark {
-    font-size: 3.5rem;
+    font-size: calc(3.5rem * var(--desktop-font-scale));
   }
 
   .contact-section h3 {
-    font-size: 1.8rem;
+    font-size: calc(1.8rem * var(--desktop-font-scale));
     margin-bottom: 1rem;
   }
 
   .contact-item a {
-    font-size: 1.5rem;
+    font-size: calc(1.5rem * var(--desktop-font-scale));
     font-weight: 400;
   }
 
@@ -200,7 +200,7 @@
   }
 
   .footer-bottom p {
-    font-size: 1rem;
+    font-size: calc(1rem * var(--desktop-font-scale));
   }
 }
 
@@ -217,11 +217,11 @@
   }
 
   .contact-item a {
-    font-size: 1.1rem;
+    font-size: calc(1.1rem * var(--desktop-font-scale));
   }
 
   .contact-section h3 {
-    font-size: 1.5rem;
+    font-size: calc(1.5rem * var(--desktop-font-scale));
   }
 
   .contact-icons {

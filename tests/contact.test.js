@@ -60,7 +60,7 @@ test('valid enquiry is verified and sent to the fixed recipient with reply-to an
   assert.equal(calls.length, 2);
   assert.equal(calls[1].url, 'https://api.resend.com/emails');
   const email = JSON.parse(calls[1].options.body);
-  assert.deepEqual(email.to, ['deni@devision.hr']);
+  assert.deepEqual(email.to, ['info@devision.hr']);
   assert.equal(email.reply_to, valid.email);
   assert.equal(email.from, env.CONTACT_FROM_EMAIL);
   assert.match(email.text, /Web i SEO/);

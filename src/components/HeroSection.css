@@ -26,13 +26,13 @@
 }
 
 .hero-header h1 {
-    font-size: 3.7rem;
+    font-size: calc(3.7rem * var(--desktop-font-scale));
     font-weight: 700;
     margin-bottom: 1rem;
 }
 
 .hero-header p {
-    font-size: 1.1rem;
+    font-size: calc(1.1rem * var(--desktop-font-scale));
     color: var(--color-muted);
     line-height: 1.6;
     margin-bottom: 1.5rem;
@@ -94,7 +94,7 @@
     }
 
     .hero-header h1 {
-        font-size: 2.8rem;
+        font-size: calc(2.8rem * var(--desktop-font-scale));
     }
 
     .icons-social-hero {
@@ -104,6 +104,6 @@
 
 @media (max-width: 500px) {
     .hero-header h1 {
-        font-size: 2rem;
+        font-size: calc(2rem * var(--desktop-font-scale));
     }
 }
