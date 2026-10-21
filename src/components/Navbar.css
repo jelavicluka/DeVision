@@ -144,6 +144,12 @@
     align-items: center;
 }
 
+@media (min-width: 1001px) {
+    .navbar .tabs a {
+        font-size: calc(clamp(1rem, 1.45vw, 1.35rem) * var(--desktop-font-scale) * 1.265);
+    }
+}
+
 @media (max-width: 1000px) {
     .navbar {
         padding: 0 clamp(1.25rem, 5vw, 3rem);

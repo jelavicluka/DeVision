@@ -75,7 +75,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 }
 
 .home-hero h1 {
-  font-size: calc(6.7cqw * var(--desktop-font-scale));
+  font-size: calc(6.7cqw * var(--desktop-font-scale) * 0.8);
   line-height: 1;
 }
 
@@ -91,7 +91,7 @@ html:has(.home-pdf)::-webkit-scrollbar {
 
 .home-hero p {
   margin-top: 3.9cqw;
-  font-size: calc(2.1cqw * var(--desktop-font-scale));
+  font-size: calc(2.1cqw * var(--desktop-font-scale) * 0.8);
   line-height: 1.25;
 }
 

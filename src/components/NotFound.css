@@ -1,6 +1,10 @@
+body:has(.not-found) {
+  padding-top: 0;
+}
+
 .not-found {
   max-width: 1440px;
-  min-height: calc(100svh - var(--navbar-height));
+  min-height: 100svh;
   margin: 0 auto;
   padding: clamp(3rem, 6vw, 6rem) clamp(1.5rem, 5vw, 5rem) 2.5rem;
   display: flex;

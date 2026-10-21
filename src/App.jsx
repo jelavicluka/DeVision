@@ -1,6 +1,6 @@
 import './App.css';
 import { lazy, Suspense, useEffect } from 'react';
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Outlet, Route, Routes, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './components/Home';
 import Footer from './components/Footer';
@@ -27,23 +27,33 @@ function ScrollToTop() {
   return null;
 }
 
+function SiteLayout() {
+  return (
+    <>
+      <Navbar />
+      <Outlet />
+      <Footer />
+      <ScrollTopButton />
+    </>
+  );
+}
+
 function App() {
   return (
     <div className="app">
       <PageMetadata />
       <ScrollToTop />
-      <Navbar />
       <Suspense fallback={<div className="route-loading" aria-live="polite">Loading…</div>}>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/privatnost" element={<Privacy />} />
+          <Route element={<SiteLayout />}>
+            <Route path="/" element={<Home />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/privatnost" element={<Privacy />} />
+          </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Suspense>
-      <Footer />
-      <ScrollTopButton />
     </div>
   );
 }

@@ -14,7 +14,9 @@ export function render(pathname) {
   const Page = { '/': Home, '/services': Services, '/contact': Contact, '/privatnost': Privacy }[pathname] || NotFound;
   return renderToString(
     <MemoryRouter initialEntries={[pathname]}>
-      <div className="app"><Navbar /><Page /><Footer /><ScrollTopButton /></div>
+      <div className="app">
+        {Page === NotFound ? <Page /> : <><Navbar /><Page /><Footer /><ScrollTopButton /></>}
+      </div>
     </MemoryRouter>
   );
 }
