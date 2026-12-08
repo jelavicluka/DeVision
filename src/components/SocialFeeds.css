@@ -75,6 +75,7 @@
 
 .social-feeds__controls {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0;
   padding: 0.25cqw 0.8cqw;
@@ -85,7 +86,8 @@
 .social-feeds button:focus-visible { outline: 2px solid #ff3cb4; outline-offset: -3px; border-radius: 6px; }
 .social-feeds__selectors button > span { width: 7px; height: 7px; border-radius: 50%; background: #ffffff45; transition: background 0.25s, width 0.25s; }
 .social-feeds__selectors button[aria-pressed='true'] > span { width: 22px; border-radius: 4px; background: #ff3cb4; }
-.social-feeds__count { margin-left: auto; color: #aaa; font-size: calc(0.65rem * var(--desktop-font-scale)); letter-spacing: 0.1em; white-space: nowrap; }
+.social-feeds__status { display: flex; align-items: center; margin-left: auto; }
+.social-feeds__count { color: #aaa; font-size: calc(0.65rem * var(--desktop-font-scale)); letter-spacing: 0.1em; white-space: nowrap; }
 
 @media (min-width: 761px) and (max-width: 1000px) {
   .social-feeds__crop { aspect-ratio: 3 / 3.6; }
